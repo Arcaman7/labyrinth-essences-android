@@ -1,0 +1,24 @@
+[gd_resource type="Resource" load_steps=10 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/hd_cast/bark-value.png" id="1"]
+[ext_resource type="Texture2D" path="res://assets/hd_cast/bark-rough.png" id="2"]
+[ext_resource type="Texture2D" path="res://assets/hd_cast/bark-normal.png" id="3"]
+[ext_resource type="Texture2D" path="res://assets/hd_cast/bone-value.png" id="4"]
+[ext_resource type="Texture2D" path="res://assets/hd_cast/bone-rough.png" id="5"]
+[ext_resource type="Texture2D" path="res://assets/hd_cast/bone-normal.png" id="6"]
+[ext_resource type="Texture2D" path="res://assets/hd_cast/char-value.png" id="7"]
+[ext_resource type="Texture2D" path="res://assets/hd_cast/char-rough.png" id="8"]
+[ext_resource type="Texture2D" path="res://assets/hd_cast/char-normal.png" id="9"]
+
+[resource]
+metadata/maps = {
+"bark-value": ExtResource("1"),
+"bark-rough": ExtResource("2"),
+"bark-normal": ExtResource("3"),
+"bone-value": ExtResource("4"),
+"bone-rough": ExtResource("5"),
+"bone-normal": ExtResource("6"),
+"char-value": ExtResource("7"),
+"char-rough": ExtResource("8"),
+"char-normal": ExtResource("9")
+}

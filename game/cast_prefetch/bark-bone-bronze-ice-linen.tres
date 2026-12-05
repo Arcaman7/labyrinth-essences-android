@@ -1,0 +1,36 @@
+[gd_resource type="Resource" load_steps=16 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/hd_cast/bark-value.png" id="1"]
+[ext_resource type="Texture2D" path="res://assets/hd_cast/bark-rough.png" id="2"]
+[ext_resource type="Texture2D" path="res://assets/hd_cast/bark-normal.png" id="3"]
+[ext_resource type="Texture2D" path="res://assets/hd_cast/linen-value.png" id="4"]
+[ext_resource type="Texture2D" path="res://assets/hd_cast/linen-rough.png" id="5"]
+[ext_resource type="Texture2D" path="res://assets/hd_cast/linen-normal.png" id="6"]
+[ext_resource type="Texture2D" path="res://assets/hd_cast/ice-value.png" id="7"]
+[ext_resource type="Texture2D" path="res://assets/hd_cast/ice-rough.png" id="8"]
+[ext_resource type="Texture2D" path="res://assets/hd_cast/ice-normal.png" id="9"]
+[ext_resource type="Texture2D" path="res://assets/hd_cast/bone-value.png" id="10"]
+[ext_resource type="Texture2D" path="res://assets/hd_cast/bone-rough.png" id="11"]
+[ext_resource type="Texture2D" path="res://assets/hd_cast/bone-normal.png" id="12"]
+[ext_resource type="Texture2D" path="res://assets/hd_cast/bronze-value.png" id="13"]
+[ext_resource type="Texture2D" path="res://assets/hd_cast/bronze-rough.png" id="14"]
+[ext_resource type="Texture2D" path="res://assets/hd_cast/bronze-normal.png" id="15"]
+
+[resource]
+metadata/maps = {
+"bark-value": ExtResource("1"),
+"bark-rough": ExtResource("2"),
+"bark-normal": ExtResource("3"),
+"linen-value": ExtResource("4"),
+"linen-rough": ExtResource("5"),
+"linen-normal": ExtResource("6"),
+"ice-value": ExtResource("7"),
+"ice-rough": ExtResource("8"),
+"ice-normal": ExtResource("9"),
+"bone-value": ExtResource("10"),
+"bone-rough": ExtResource("11"),
+"bone-normal": ExtResource("12"),
+"bronze-value": ExtResource("13"),
+"bronze-rough": ExtResource("14"),
+"bronze-normal": ExtResource("15")
+}

@@ -1,0 +1,42 @@
+[gd_resource type="Resource" load_steps=19 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/hd_cast/flesh-value.png" id="1"]
+[ext_resource type="Texture2D" path="res://assets/hd_cast/flesh-rough.png" id="2"]
+[ext_resource type="Texture2D" path="res://assets/hd_cast/flesh-normal.png" id="3"]
+[ext_resource type="Texture2D" path="res://assets/hd_cast/twill-value.png" id="4"]
+[ext_resource type="Texture2D" path="res://assets/hd_cast/twill-rough.png" id="5"]
+[ext_resource type="Texture2D" path="res://assets/hd_cast/twill-normal.png" id="6"]
+[ext_resource type="Texture2D" path="res://assets/hd_cast/ice-value.png" id="7"]
+[ext_resource type="Texture2D" path="res://assets/hd_cast/ice-rough.png" id="8"]
+[ext_resource type="Texture2D" path="res://assets/hd_cast/ice-normal.png" id="9"]
+[ext_resource type="Texture2D" path="res://assets/hd_cast/bone-value.png" id="10"]
+[ext_resource type="Texture2D" path="res://assets/hd_cast/bone-rough.png" id="11"]
+[ext_resource type="Texture2D" path="res://assets/hd_cast/bone-normal.png" id="12"]
+[ext_resource type="Texture2D" path="res://assets/hd_cast/iron-value.png" id="13"]
+[ext_resource type="Texture2D" path="res://assets/hd_cast/iron-rough.png" id="14"]
+[ext_resource type="Texture2D" path="res://assets/hd_cast/iron-normal.png" id="15"]
+[ext_resource type="Texture2D" path="res://assets/hd_cast/silver-value.png" id="16"]
+[ext_resource type="Texture2D" path="res://assets/hd_cast/silver-rough.png" id="17"]
+[ext_resource type="Texture2D" path="res://assets/hd_cast/silver-normal.png" id="18"]
+
+[resource]
+metadata/maps = {
+"flesh-value": ExtResource("1"),
+"flesh-rough": ExtResource("2"),
+"flesh-normal": ExtResource("3"),
+"twill-value": ExtResource("4"),
+"twill-rough": ExtResource("5"),
+"twill-normal": ExtResource("6"),
+"ice-value": ExtResource("7"),
+"ice-rough": ExtResource("8"),
+"ice-normal": ExtResource("9"),
+"bone-value": ExtResource("10"),
+"bone-rough": ExtResource("11"),
+"bone-normal": ExtResource("12"),
+"iron-value": ExtResource("13"),
+"iron-rough": ExtResource("14"),
+"iron-normal": ExtResource("15"),
+"silver-value": ExtResource("16"),
+"silver-rough": ExtResource("17"),
+"silver-normal": ExtResource("18")
+}

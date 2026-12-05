@@ -1,0 +1,5 @@
+Bow draw and release: English Longbow Draw.wav and English Longbow Shoot.wav
+by Still North Media, from Medieval sound effects — Weapon Textures.
+CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/
+Source: https://opengameart.org/content/medieval-sound-effects-weapon-textures
+Edits: excerpts, mono resample, gain and fades; draw excerpts shortened to fit animation.

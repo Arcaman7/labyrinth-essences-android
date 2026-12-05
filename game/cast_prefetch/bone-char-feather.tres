@@ -1,0 +1,24 @@
+[gd_resource type="Resource" load_steps=10 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/hd_cast/feather-value.png" id="1"]
+[ext_resource type="Texture2D" path="res://assets/hd_cast/feather-rough.png" id="2"]
+[ext_resource type="Texture2D" path="res://assets/hd_cast/feather-normal.png" id="3"]
+[ext_resource type="Texture2D" path="res://assets/hd_cast/char-value.png" id="4"]
+[ext_resource type="Texture2D" path="res://assets/hd_cast/char-rough.png" id="5"]
+[ext_resource type="Texture2D" path="res://assets/hd_cast/char-normal.png" id="6"]
+[ext_resource type="Texture2D" path="res://assets/hd_cast/bone-value.png" id="7"]
+[ext_resource type="Texture2D" path="res://assets/hd_cast/bone-rough.png" id="8"]
+[ext_resource type="Texture2D" path="res://assets/hd_cast/bone-normal.png" id="9"]
+
+[resource]
+metadata/maps = {
+"feather-value": ExtResource("1"),
+"feather-rough": ExtResource("2"),
+"feather-normal": ExtResource("3"),
+"char-value": ExtResource("4"),
+"char-rough": ExtResource("5"),
+"char-normal": ExtResource("6"),
+"bone-value": ExtResource("7"),
+"bone-rough": ExtResource("8"),
+"bone-normal": ExtResource("9")
+}

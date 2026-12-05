@@ -1,0 +1,15 @@
+.godot/
+build/
+delivery/
+__pycache__/
+*.apk
+*.aab
+*.idsig
+*.keystore
+*.jks
+*.p12
+*.pem
+.env
+.env.*
+*password.txt
+export_credentials.cfg
